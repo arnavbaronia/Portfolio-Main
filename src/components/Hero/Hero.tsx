@@ -60,8 +60,8 @@ export default function Hero() {
         }}
       >
         {state.language === "english"
-          ? "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, Lightning Web Components, Salesforce automation, and SAP integrations, with a passion for designing and building scalable enterprise solutions."
-          : "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, Lightning Web Components, Salesforce automation, and SAP integrations, with a passion for designing and building scalable enterprise solutions."}
+          ? "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, LWCs, automations, integrations and building scalable enterprise solutions."
+          : "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, LWCs, automations, integrations and building scalable enterprise solutions."}
       </motion.h4>
 
       <motion.button
