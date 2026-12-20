@@ -20,7 +20,7 @@ export default function Manifest() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, type: 'spring' }}
       >
-        {<h3>{message}</h3>}
+        {<h2>{message}</h2>}
       </motion.a>
     </div>
   );
