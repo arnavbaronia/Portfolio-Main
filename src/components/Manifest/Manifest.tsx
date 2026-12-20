@@ -25,3 +25,4 @@ export default function Manifest() {
       </motion.a>
     </div>
   );
+}
