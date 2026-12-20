@@ -6,7 +6,7 @@ import { store } from '../../App';
 export default function Manifest() {
   const [state] = useContext(store);
 
-  // const message = 'Salesforce Developer at Deloitte, building scalable enterprise solutions through Sales Cloud, Service Cloud, Agentforce, and seamless SAP integrations.';
+  const message = 'Salesforce Developer at Deloitte, building scalable enterprise solutions through Sales Cloud, Service Cloud, Agentforce, and seamless SAP integrations.';
 
   return (
     <div
@@ -20,7 +20,7 @@ export default function Manifest() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, type: 'spring' }}
       >
-        {/* <h1>{message}</h1> */}
+        {<h3>{message}</h3>}
       </motion.a>
     </div>
   );
