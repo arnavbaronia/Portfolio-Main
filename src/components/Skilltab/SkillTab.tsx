@@ -11,7 +11,7 @@ export interface SkillTabProps {
 
 export default function SkillTab(props: SkillTabProps) {
   const { topic } = props;
-  const [state, dispatch] = useContext(store);
+  const [state] = useContext(store);
 
   return (
     <motion.div
@@ -19,14 +19,37 @@ export default function SkillTab(props: SkillTabProps) {
       initial={{ scale: 0 }}
       whileInView={{ scale: 1 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.6, type: "spring", bounce: 0.4, delay: topic === "libraries" ? 0.35 : topic === "prototyping" ? 0.35 : topic === "code" ? 0.65 : 0.05 }}
+      transition={{
+        duration: 0.6,
+        type: "spring",
+        bounce: 0.4,
+        delay:
+          topic === "libraries" || topic === "prototyping"
+            ? 0.35
+            : topic === "code"
+            ? 0.65
+            : 0.05
+      }}
     >
-      <h3 className={`head ${state.darkmode ? "white" : ""}`}>{returnTabName(topic, state.language)}</h3>
-      
-      {/* Languages Tab */}
+      <h3 className={`head ${state.darkmode ? "white" : ""}`}>
+        {returnTabName(topic, state.language)}
+      </h3>
+
+      {/* Salesforce Development */}
+      {topic === "salesforce" && (
+        <div className="skill-tab-list">
+          <Image source="salesforce" name="Salesforce" />
+          <Image source="apex" name="Apex" />
+          <Image source="lwc" name="Lightning Web Components" />
+          <Image source="soql" name="SOQL" />
+          <Image source="agentforce" name="Agentforce" />
+          <Image source="sap" name="SAP Integration" />
+        </div>
+      )}
+
+      {/* Languages */}
       {topic === "languages" && (
         <div className="skill-tab-list languages">
-          {/* <Image source="sass" name="SASS/SCSS" /> */}
           <Image source="html" name="HTML" />
           <Image source="css" name="CSS" />
           <Image source="javascript" name="JavaScript" />
@@ -36,28 +59,26 @@ export default function SkillTab(props: SkillTabProps) {
         </div>
       )}
 
-      {/* Frameworks Tab */}
+      {/* Frameworks */}
       {topic === "frameworks" && (
         <div className="skill-tab-list">
           <Image source="react" name="React" />
-          {/* <Image source="tailwind" name="TailwindCSS" /> */}
           <Image source="node" name="Node.js" />
           <Image source="express" name="Express.js" />
-          {/* <Image source="materialui" name="Material UI" /> */}
         </div>
       )}
 
-      {/* Libraries Tab */}
+      {/* Libraries */}
       {topic === "libraries" && (
         <div className="skill-tab-list">
           <Image source="redux" name="Redux" />
           <Image source="framermotion" name="Framer Motion" />
-          {/* <Image source="mongodb" name="MongoDB" /> */}
           <Image source="mysql" name="MySQL" />
+          <Image source="mongodb" name="MongoDB" />
         </div>
       )}
 
-      {/* Collaborative Tab */}
+      {/* Collaborative Tools */}
       {topic === "collaborative" && (
         <div className="skill-tab-list">
           <Image source="git" name="Git" />
@@ -65,7 +86,7 @@ export default function SkillTab(props: SkillTabProps) {
         </div>
       )}
 
-      {/* Prototyping Tab */}
+      {/* Prototyping */}
       {topic === "prototyping" && (
         <div className="skill-tab-list">
           <Image source="figma" name="Figma" />
@@ -73,7 +94,7 @@ export default function SkillTab(props: SkillTabProps) {
         </div>
       )}
 
-      {/* Code Editor Tab */}
+      {/* Code Editor */}
       {topic === "code" && (
         <div className="skill-tab-list one-item">
           <Image source="vscode" name="VSCode" />
