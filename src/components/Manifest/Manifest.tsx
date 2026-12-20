@@ -6,8 +6,7 @@ import { store } from '../../App';
 export default function Manifest() {
   const [state] = useContext(store);
 
-  const message =
-    'Salesforce Developer at Deloitte, building scalable enterprise solutions through Sales Cloud, Service Cloud, Agentforce, and seamless SAP integrations.';
+  // const message = 'Salesforce Developer at Deloitte, building scalable enterprise solutions through Sales Cloud, Service Cloud, Agentforce, and seamless SAP integrations.';
 
   return (
     <div
