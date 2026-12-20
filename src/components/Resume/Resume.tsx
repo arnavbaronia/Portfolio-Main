@@ -49,7 +49,7 @@ export default function Resume() {
           </p>
           <a
             download="Arnav_Resume.pdf"
-            href={require("../../assets/documents/Arnav_Resume.pdf")}
+            href={require("../../assets/documents/Resume_Arnav_Deloitte_New.pdf")}
           >
             <button
               className="download"
