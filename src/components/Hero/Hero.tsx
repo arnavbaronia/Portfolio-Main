@@ -15,7 +15,7 @@ export default function Hero() {
       <motion.img
         className="img-avatar"
         src={require("../../assets/images/arnav.jpeg")}
-        alt="Profile Avatar"
+        alt="Arnav Baronia"
         initial={{ opacity: 0, y: 350 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ type: "spring", duration: 0.6 }}
@@ -44,7 +44,9 @@ export default function Hero() {
           y: { duration: 0.6, type: "spring" },
         }}
       >
-        {state.language === "english" ? "Full Stack Developer" : "Full Stack Developer"}
+        {state.language === "english"
+          ? "Salesforce Developer"
+          : "Salesforce Developer"}
       </motion.h1>
 
       <motion.h4
@@ -57,11 +59,13 @@ export default function Hero() {
           y: { duration: 0.55, type: "spring" },
         }}
       >
-        {state.language === "english" ? "Passionate developer with expertise in React and a focus on creating responsive web applications. Always eager to innovate and enhance user experiences." : "Passionate developer with expertise in React and a focus on creating responsive web applications. Always eager to innovate and enhance user experiences."}
+        {state.language === "english"
+          ? "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, Lightning Web Components, Salesforce automation, and SAP integrations, with a passion for designing and building scalable enterprise solutions."
+          : "Analyst at Deloitte, specializing in Salesforce development across Sales Cloud, Service Cloud, and Agentforce. Experienced in Apex, Lightning Web Components, Salesforce automation, and SAP integrations, with a passion for designing and building scalable enterprise solutions."}
       </motion.h4>
 
       <motion.button
-        onClick={(e) => scroll("about-me")}
+        onClick={() => scroll("about-me")}
         onMouseDown={playAudio}
         onMouseUp={playAudio}
         initial={{ opacity: 0, y: 140 }}
@@ -72,8 +76,16 @@ export default function Hero() {
           y: { duration: 0.4, type: "spring" },
         }}
       >
-        <h3>{state.language === "english" ? "Learn More About Me!" : "Learn More About Me!"}</h3>
-        <img src={require("../../assets/images/arrow.png")} alt="Arrow Icon" />
+        <h3>
+          {state.language === "english"
+            ? "Learn More About Me!"
+            : "Learn More About Me!"}
+        </h3>
+
+        <img
+          src={require("../../assets/images/arrow.png")}
+          alt="Arrow Icon"
+        />
       </motion.button>
     </div>
   );
